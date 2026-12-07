@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Task Manager</title>
+    <!-- website icon -->
+    <link rel="icon" href="assets/image/check.png">
+    <!-- css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- remixicon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- bootstrap -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <!-- header -->
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Task Manager home">
+            <span class="brand-icon" aria-hidden="true"><i class="ri-check-line"></i></span>
+            <span>Task Manager</span>
+        </a>
+        <span class="header-note">Make space for what matters</span>
+    </header>
+
+    <!-- main - section  -->
+    <main class="page-content">
+
+        <!-- into  -->
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">YOUR WORKSPACE</p>
+            <h1 id="page-title">Plan your day.</h1>
+            <p class="intro-copy">Capture your tasks, set a priority, and keep moving forward.</p>
+        </section>
+
+        <div class="workspace">
+
+            <!-- starting  -->
+            <section class="panel form-panel" aria-labelledby="form-title">
+                
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">GET STARTED</p>
+                        <h2 id="form-titl">Add a task</h2>
+                    </div>
+                    <span class="heading-icon" aria-hidden="true">＋</span>
+                </div>
+
+                <form id="taskForm">
+                    <div class="field">
+                        <label for="title">Task title</label>
+                        <input id="title" name="title" type="text" placeholder=""
+                           required>
+                    </div>
+                    <div class="field">
+                        <label for="description">Description <span class="optional">(optional)</span></label>
+                         <input id="description" name="description" type="text" placeholder="Add a few details..."required>
+                    </div>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="date">Due date</label>
+                            <input id="date" name="date" type="date">
+                        </div>
+                        <div class="field">
+                            <label for="priority">Priority</label>
+                            <select id="priority" name="priority">
+                                <option value="low">Low</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                    </div>
+                    <a href="task.html">
+                         <button class="add-button" type="submit">Add task <span>→</span></button>
+                    </a>
+                   
+                </form>
+
+            </section>
+
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
